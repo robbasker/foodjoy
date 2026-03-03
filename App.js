@@ -1,9 +1,6 @@
 import React from 'react';
-import { View } from 'react-native';
-import WelcomeScreen from './app/screens/WelcomeScreen';
-import OnboardingPlan from './app/screens/OnboardingPlan';
+import FoodSearchScreen from './app/screens/FoodSearchScreen';
 
 export default function App() {
-  return <WelcomeScreen/>;
-  
-  }
+  return <FoodSearchScreen />;
+}
